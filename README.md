@@ -75,7 +75,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/vishalkhade25/Blog-Backend-PERN
 cd blog_backend_PERN
 ```
 
